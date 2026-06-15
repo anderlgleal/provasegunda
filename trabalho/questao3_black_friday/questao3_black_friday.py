@@ -20,14 +20,6 @@ Antes de executar:
 2. Coloque o arquivo na pasta ../dados/ e ajuste o nome em
    NOME_ARQUIVO, se necessario.
 
-OBSERVACAO IMPORTANTE:
-Como os nomes exatos das colunas podem variar um pouco de uma versao
-para outra do dataset, este script faz uma normalizacao automatica dos
-nomes de coluna (tudo em minusculas, espacos trocados por "_"). Se os
-nomes dos alvos abaixo (TARGET_*) nao baterem com os nomes reais do seu
-CSV, o script imprime a lista de colunas disponiveis para voce ajustar.
-"""
-
 import pandas as pd
 import numpy as np
 from pathlib import Path
